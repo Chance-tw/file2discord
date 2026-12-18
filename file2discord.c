@@ -2011,9 +2011,7 @@ int main(int argc, char **argv){
 }
 
 /*
-    gcc -g -O1 file2discord-delete-network-before-file.c -o file2discord-delete-network-before-file -lcurl -pthread -latomic
+    gcc file2discord.c -o file2discord -lcurl -pthread -latomic
 
-    gcc -g -O1 file2discord-delete-network-before-file.c -o file2discord-overhaul -lcurl -pthread -latomic
-
-    sudo perf stat ./file2discord-delete-network-before-file -
+    ./file2discord --help
 */
