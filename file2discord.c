@@ -8,6 +8,9 @@
 #include <stdatomic.h>
 #include <pthread.h>
 
+#define ID_LENGTH 19
+#define KEY_SIZE 16
+
 struct return_message{
     size_t size;
     char *data;
@@ -64,8 +67,6 @@ struct thread_args{
 };
 
 size_t BLOCK_SIZE=1024*1024*20;
-uint8_t ID_LENGTH=19;
-uint8_t KEY_SIZE=16;
 _Atomic(uint8_t) all_working=1; //1: working, 2: finished, 0: failed
 
 //so curl give a valid return, but throws away the unneeded data
